@@ -1,4 +1,4 @@
-# Generating a Travel Itinerary using Google Gemini API and Lite API Travel
+Welcome to the documentation for the Travel Itinerary Generator powered by Google Generative AI. This application allows users to input their travel details and preferences, and it generates a detailed itinerary along with suggestions for places to visit and stay.
 
 ## Introduction
 This page explains how to integrate Google Gemini API into your application to generate detailed travel itineraries based on user input. 
