@@ -1,7 +1,7 @@
-# Generating a Travel Itinerary using Google Generative AI
+# Generating a Travel Itinerary using Google Gemini API and Lite API Travel
 
 ## Introduction
-This page explains how to integrate Google Generative AI into your application to generate detailed travel itineraries based on user input. You’ll learn how to collect data through a form, construct a prompt, send it to the API, and display the results.
+This page explains how to integrate Google Gemini API into your application to generate detailed travel itineraries based on user input. 
 
 ## Form Setup
 In the front-end, users will input the destination, travel dates, and preferences. This data is collected via a form and sent to the backend for processing.
