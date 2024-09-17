@@ -8,3 +8,8 @@
 - **Front-End**: HTML, CSS (with custom styles), JavaScript
 - **Back-End**: Node.js, Express.js
 - **APIs**: Google Generative AI, LiteAPI
+
+## Start the server
+- npm start
+- The application will be available at http://localhost:3001
+
