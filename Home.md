@@ -20,3 +20,5 @@ In the front-end, users will input the destination, travel dates, and preference
   
   <button type="submit">Generate Itinerary</button>
 </form>
+
+
